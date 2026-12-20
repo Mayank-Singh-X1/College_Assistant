@@ -1,0 +1,5 @@
+chonkie
+docling==2.159.1
+openai
+python-dotenv
+qdrant-client
